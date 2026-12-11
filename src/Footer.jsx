@@ -43,7 +43,7 @@ function Footer() {
                     <p className="text-gray-300 font-extrabold">
                         📞 Հեռախոս:{" "}
                         <a
-                            href="tel:+37495559514"
+                            href="tel:+37495449414"
                             className="text-green-400 hover:underline hover:text-green-300 transition"
                         >
                             +374 95 449414
